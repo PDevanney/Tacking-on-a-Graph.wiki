@@ -12,4 +12,4 @@
 ##### Plan of Work
 1.	Begin implementation of Optimal Movement
 2.	Finish Testing suite for Distance and Searching
-3.      Keep WiKi up to date. Transfer meeting summaries. Add research.
+3. Keep WiKi up to date. Transfer meeting summaries. Add research.
