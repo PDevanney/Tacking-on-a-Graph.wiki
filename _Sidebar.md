@@ -1,5 +1,5 @@
 <ul>
-  <li> Meeting Minutes
+  <li> <a href="/wiki/Meeting Minutes">Meeting Minutes</a>
     <ul>
       <li>Meeting 1</li>
       <li>Meeting 2</li>
