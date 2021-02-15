@@ -1,0 +1,17 @@
+## Supervisor Meeting 17 -- February 11, 2021
+### Patrick Devanney, Dr. Jessica Enright
+
+##### Discuss what has been done this week
+> The first item tackled this week was the Dissertation Plan. Where I walked Jess through my plan for the rest of the Semester. With particular thought on the dissertation. I highlighted that I wished to submit a first draft for review by the 4th of March. Next we talked about my plan fort he Evaluation and the graphs I want to produce. Where I would have 12 Graphs in total. 3 for each type of Tower for each graph type (Erdos Renyi, Random Tree). Each graph would highlight the Graph Size on the X-Axis, plotted against the Turn(Path Length)/Clock Time on the Y-Axis. Each graph would be for a specific Tower and have 3 line-graphs on top that highlighted the different type of Target.
+
+>Next I walked through the Completed Big O calculations. I spent time  on the idea of List Comprehension and Pre-Existing functions. Although the List comprehension may appear to be higher complexity Jess said it shouldn't be any slower than the naïve approach and I should discuss this in the Evaluation of the project. For pre-existing functions I discussed the complexity of functions from out-with the project. Focusing on the Numpy.Argpartition() method. Jess said that for functions like these often a best guess is viable but I should be prepared to explain my reasoning in the dissertation.
+
+> Finally I stated that minor bug fixes have been made - changing the return type of Optimal path. And Unittests updated to run successfully. Additionally, began writing the first Stage of Dissertation (Motivations and Aims)
+
+> This week I began with an Overview into the current status of my product. I initially stated that the implementation of my product has been completed however, as the meeting progressed I discussed some final changes I wish to make. However, these are very minor. We then discussed the Big O Notation I had finalised - particularly focusing on the Optimal implementation. Jessica suggested that I write up my reasoning behind the Optimal recursive function being O(n!), additionally Jess sent a message following the completion of the meeting that O(n n!) is possible and so the write-up must be updated to accommodate that. Next we discussed the Timeout feature, currently set to 10 minutes which Jess said is plenty of time but I will look into reducing the timeout to 5 minutes so that it is more manageable. Unit tests were updated to accommodate the changes with the timeout feature. We also discussed the output to CSV - currently not working due to a bug brought about by the time-out feature. Finally, I discussed the work done on the Dissertation - Evaluation section was begun and over of Implementation section was compiled. 
+
+##### Discuss what needs to be done in the forthcoming week
+
+>Finally, I discussed my plan for the forthcoming reading week. I plan to focus primarily on the Dissertation this week. I wish to have all Evaluation results measured and recorded.
+
+> At the end of the meeting I also had a discussion with Jess regarding another variable to record - Changing Tower Count. I noted that I need to remove myself from the Implementation of the project but I highlighted my desire to do this and I feel I am capable to implement and record results for it quickly.
